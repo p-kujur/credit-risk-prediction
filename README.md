@@ -110,3 +110,4 @@ credit-risk-anomaly-detection/
 
 
 **Note**: This is an educational/experimental project. In a real lending system, anomaly detection would be one signal among many used by credit risk teams for manual review.
+"# credit-risk-prediction" 
