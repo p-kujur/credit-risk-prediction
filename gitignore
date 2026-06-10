@@ -1,0 +1,69 @@
+# ===========================================
+# Credit Risk Anomaly Detection - .gitignore
+# ===========================================
+
+# Data files (do not commit large/sensitive CSV)
+*.csv
+credit_risk_dataset.csv
+data/
+datasets/
+
+# Jupyter Notebook checkpoints and outputs (optional - some people commit outputs)
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+conda-env/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+*.tmp
+
+# Model files (optional - uncomment if you want to version models)
+# *.joblib
+# *.pkl
+# models/
